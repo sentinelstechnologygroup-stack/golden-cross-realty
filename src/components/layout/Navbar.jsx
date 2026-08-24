@@ -61,13 +61,11 @@ export default function Navbar() {
         <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
           <div className="flex items-center justify-between h-20">
             <Link to="/" className="flex items-center gap-3">
-              <div className="w-10 h-10 border-2 border-gold flex items-center justify-center">
-                <span className="font-heading text-xl font-bold text-gold">G</span>
-              </div>
-              <div className="flex flex-col leading-none">
-                <span className="font-heading text-xl font-semibold text-alabaster tracking-wide">GOLDEN CROSS</span>
-                <span className="text-gold text-[10px] font-body tracking-[0.3em] uppercase">Realty</span>
-              </div>
+              <img
+                src="/images/golden-cross-realty-logo.png"
+                alt="Golden Cross Realty"
+                className="h-14 w-14 rounded-sm object-cover"
+              />
             </Link>
 
             <div className="hidden xl:flex items-center gap-1">

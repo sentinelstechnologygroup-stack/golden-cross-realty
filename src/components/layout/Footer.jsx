@@ -14,13 +14,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 border-2 border-gold flex items-center justify-center">
-                <span className="font-heading text-xl font-bold text-gold">G</span>
-              </div>
-              <div className="flex flex-col leading-none">
-                <span className="font-heading text-xl font-semibold text-alabaster">GOLDEN CROSS</span>
-                <span className="text-gold text-[10px] font-body tracking-[0.3em] uppercase">Realty</span>
-              </div>
+              <img
+                src="/images/golden-cross-realty-logo.png"
+                alt="Golden Cross Realty"
+                className="h-20 w-20 rounded-sm object-cover"
+              />
             </div>
             <p className="text-alabaster/50 text-sm leading-relaxed mb-6">
               Guiding you home with expert real estate services in Conroe and surrounding Texas areas. Rooted in values, committed to your journey.
